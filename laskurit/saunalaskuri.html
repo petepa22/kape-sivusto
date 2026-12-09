@@ -1394,7 +1394,7 @@ html[data-suunta="taakse"]::view-transition-new(root) { animation-name: sisaan-v
 
   /* ---------- Laskurikohtaiset asetukset vaiheittaiselle näkymälle ---------- */
   var CFG_R = function(a, b) { return fmt(a) + ' \u2013 ' + fmt(b) + ' \u20ac'; };
-  var CFG_V = function(a, b) { return '-' + fmt(a) + ' \u2013 ' + fmt(b) + ' \u20ac'; };
+  var CFG_V = function(a, b) { return fmt(a) + ' \u2013 ' + fmt(b) + ' \u20ac'; };
   var CFG_N = function(n) { return String(Math.round(n * 100) / 100).replace('.', ','); };
   var CFG_L = function(s) { return String(s).replace(/(\d)\.(\d)/g, '$1,$2'); };
   var CFG_EL = function(id) { return document.getElementById(id); };

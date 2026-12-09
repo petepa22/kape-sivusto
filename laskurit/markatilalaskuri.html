@@ -1765,7 +1765,7 @@ html[data-suunta="taakse"]::view-transition-new(root) { animation-name: sisaan-v
       d.lisaRows.forEach(function(r) { addRow(e, 'ali', r.label, range(r.min, r.max)); });
     }
     addRow(e, 'summa', 'Yhteensä, sis. alv', range(d.totalMin, d.totalMax));
-    addRow(e, 'vahennys', 'Kotitalousvähennys, arvio', '-' + fmt(d.vahennysMin) + ' \u2013 ' + fmt(d.vahennysMax) + ' \u20ac');
+    addRow(e, 'vahennys', 'Kotitalousvähennys, arvio', fmt(d.vahennysMin) + ' \u2013 ' + fmt(d.vahennysMax) + ' \u20ac');
     $('lopullinen-summa').textContent = range(d.finalMin, d.finalMax);
 
     var swap = function() {
